@@ -161,7 +161,7 @@ differ where they are not, and the time and GPU memory of each run.
 
 ## Previous format
 
-The first release (Hub revision `3a804c0f`, package tag `v0.1.0`) stored the modulation as tables and needed
+The first release (package tag `v0.1.0`; the Hub keeps only the current files) stored the modulation as tables and needed
 this package's model class and text-encoder adapter. It was bit-identical in edits too. The current format trades
 that for loading with the stock classes.
 
